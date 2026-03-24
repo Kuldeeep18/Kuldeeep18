@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hi%2C+I%27m+Kuldeep!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20LLM%20Builder&descAlignY=58&descSize=18&descColor=a78bfa" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hi%2C+I%27m+Kuldeep!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20&descAlignY=58&descSize=18&descColor=a78bfa" width="100%"/>
 
 <!-- Animated Typing -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I%27m+Kuldeep!;Building+Production-Ready+AI+Systems;LLM+Fine-tuning+%26+Optimization;AI+Agents+with+LangChain+%2F+LangGraph;Full+Stack+%7C+FastAPI+%7C+React;Turning+Complex+Ideas+into+Real+Products" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I%27m+Kuldeep!;Building+Production-Ready+AI+Systems;+%26+Optimization;AI+Agents+with+LangChain+%2F+LangGraph;Full+Stack+%7C+FastAPI+%7C+React;Turning+Complex+Ideas+into+Real+Products" alt="Typing SVG" /></a>
 
 <br/>
 
